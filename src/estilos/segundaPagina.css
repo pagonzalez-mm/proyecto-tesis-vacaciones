@@ -1,0 +1,221 @@
+.cabeza-registro{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.imagen-registro{
+  width: 150px;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+
+
+}
+.titulo-registro{
+    color:black;
+    font-size: 45px;
+}
+.parrafos-registro{
+    text-align: right;
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding: 20px;
+    font-size: 40px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 10px;
+
+}
+.parrafo-achalay{
+    font-size: 45px;
+}
+.parrafo-solo{
+    display: flex;
+    margin: auto;
+    margin-top: 60px;
+    width: 50%;
+    border: 5px solid rgb(78, 76, 76);
+    color: rgb(8, 7, 7);
+    background-color: azure;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    text-align: center;      
+    align-items: center;
+    border-radius: 30px;
+    font-weight: bolder;
+}
+.fecha{
+    margin: 70px;
+    margin-left: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+.inicio-fin{
+    position:relative ;
+    left: 330px;
+    margin-right: 100px;
+}
+.parrafo-fecha{
+        margin-top: 0px;
+        display: flex;
+        margin: auto;
+        width: 20%;
+        border: 2px solid rgb(7, 4, 4);
+        color: rgb(8, 7, 7);
+        background-color: azure;
+        height: 110px;
+        display: flex;
+        justify-content: center;
+        align-items: center;    
+        text-align:unset;      
+        align-items: center;
+        border-radius: 20px;
+        position:relative ;
+        left: -30px;
+        top: -10px;
+        font-weight: bolder;
+}
+.dias-disfrutar{
+        display:flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        border: 5px solid rgb(59, 59, 59);
+        color: rgb(8, 7, 7);
+        background-color: azure;
+        width: 25%;
+        height: 50px;
+        margin: auto;
+        border-radius: 20px;
+        
+}
+.dias-disfrutar p{
+    text-align: center;
+    padding-top: 0px;
+    padding-left: 50px;
+    font-size: 130%;
+}
+.supervisor-suplente{
+        display:flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        border: 5px solid rgb(59, 59, 59);
+        color: rgb(8, 7, 7);
+        background-color: azure;
+        width: 45%;
+        height: 50px;
+        margin: auto;
+        border-radius: 20px;
+        margin-top:60px;
+}
+
+.supervisor-suplente select{
+    border:none;
+    margin-bottom: 5px;
+    width: 30%;
+    font-size: 20px;
+    font-weight: bolder;
+    text-align: center;
+    background-color: rgb(2, 18, 68);
+    color: white;
+    border-radius: 10px;
+}
+.tabla{
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    border-collapse: collapse; /* elimina espacios entre bordes */
+    padding: 0px;
+
+}
+.fila{
+    background-color: rgb(1, 1, 95);
+    color:white;
+    font-size: 20px;
+    padding: 0;
+    margin: 0;
+    border: 5px solid rgb(18, 16, 151);
+
+
+}
+td{
+    padding: 0; /* elimina espacio interno */
+    margin: 0;
+    border:none;
+}
+
+.preferencia-pago{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.preferencia-pago select{
+    border: 4px groove black;
+    margin-bottom: 5px;
+    width: 10%;
+    font-size: 20px;
+    font-weight: bolder;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    color: rgb(3, 1, 1);
+    
+}
+hr{
+    width: 70%;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.firma{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.cuadro-firma{
+    border:2px solid black;
+    width: 30%;
+    height: 150px;
+    margin-top: 60px;
+    border-radius: 20px;
+}
+
+.firma label{
+    position: relative;
+    top:40px;
+    left: -10px;
+    font-size: 30px;
+    font-family: cursive;
+}
+.boton-enviar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+   
+}
+button{
+    background-color:rgb(2, 2, 110);
+    border: 3px solid rgb(3, 1, 1);
+    color: white;
+    padding: 0px 20px;
+    font-size: 30px;
+    
+
+}
+
+

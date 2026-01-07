@@ -1,0 +1,132 @@
+.pagina-registro{
+
+    border: 2px solid white;
+    width: 100%;
+    height: 1500px;
+    background-color: white;
+}
+hr{
+    border: 2px solid black;
+    width: 40%;
+}
+.cabeza-informacion{
+    background-color: rgb(165, 165, 212);
+    width: 40%;
+    margin: auto;
+    height: 150px;
+}
+
+.titulo-informacion{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    position: relative;
+    left: 10px;
+    top:-10px;
+    
+}
+h2{
+    font-family: sans-serif;
+}
+.titulo-informacion h1{
+    font-size: 40px;
+}
+
+.parrafos-ambos{
+    display:flex;
+    flex-wrap: wrap;
+    position: relative;
+    right: -40px;
+    top:-80px;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+
+table {
+  border-collapse: collapse;
+  width: 40%;
+  margin: 20px auto;
+  font-size: 16px;
+  border: 5px solid black;
+}
+
+th, td {
+  border: 2px solid rgb(0, 0, 0);
+  padding: 10px;
+  text-align: left;
+  width: 34%;
+}
+
+th {
+  background-color: rgb(255, 255, 255);
+  font-weight: bold;
+}
+.cuadro-2{
+    margin-top: 40px;
+    
+}
+.capital-humano{
+    margin-top: 40px;
+}
+
+.tres-parrafos p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: auto;
+     
+}
+.tres-parrafos{
+    margin-top: 20px;
+}
+
+.cuadro-mes{
+    content: 0px;
+    padding: 0px;
+    margin: 0px;
+    border: none; /* elimina borde del td */
+
+    
+}
+.cuadro-mes table{
+    margin: 0px;
+    width: 100%;
+    border: none; /* elimina borde del table */
+    text-align: center;
+
+    
+}
+.cuadro-mes th{
+  border: 1px solid black;
+  text-align: center;
+
+
+}
+
+.capital-humano td,th{
+    text-align: center;
+}
+
+.raya-1{
+    border: 3px solid rgb(1, 1, 61);
+}
+
+.parrafo-2{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top:30px;
+}
+.parrafo-3{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top:-10px;
+}
